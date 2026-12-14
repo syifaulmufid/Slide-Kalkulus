@@ -1,28 +1,15 @@
-"""
-Kalkulus 1 - Bab 1: Bilangan Real
-Slide presentasi menggunakan Manim + Manim-Slides.
-
-Render:
-    manim-slides render main.py Bab1
-
-Convert ke HTML:
-    manim-slides convert Bab1 index.html
-"""
-
-import sys
-import os
-
-# Tambahkan root project ke path agar bisa import config & intro
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-
 from manim import *
-from manim_slides import Slide
-from config import apply_manim_config, TEXT_COLOR
+from pathlib import Path
+import sys
+
+# Tambahkan root proyek ke import path
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+# Komponen bersama
+from config import Slide, apply_manim_config
 from intro import titlePage
-
-# Terapkan konfigurasi global
-apply_manim_config()
-
 
 class Bab1(Slide):
     """Slide presentasi Bab 1: Bilangan Real."""

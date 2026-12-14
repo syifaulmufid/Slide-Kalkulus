@@ -6,12 +6,6 @@ Digunakan di setiap main.py per Bab:
     titlePage(self, "Judul Bab", "Nama Author")
 """
 
-import sys
-import os
-
-# Pastikan root project bisa di-import
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-
 from manim import *
 from config import (
     TEXT_COLOR, ACCENT_COLOR, SUBTITLE_COLOR,
